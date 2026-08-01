@@ -1,0 +1,6 @@
+{
+  "name": "Product Photo CleanUp Studio",
+  "description": "Clean up product photos, remove backgrounds, replace backdrops, and fix lighting using natural language text instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
